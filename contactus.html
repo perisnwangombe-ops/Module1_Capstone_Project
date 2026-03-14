@@ -1,0 +1,143 @@
+<!-- contact.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us – LocalBiz</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Same header as other pages -->
+  <header class="header">
+    <div class="container">
+      <div class="logo">LocalBiz</div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="#">Categories</a>
+        <a href="#">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="search-icon">🔍</div>
+    </div>
+  </header>
+
+  <main>
+     <div class="overlay"></div>
+  <div class="content">
+    <a href="index.html" class="back-link">← Back to Directory</a>
+  </div>
+
+    <!-- Hero / Intro -->
+    <section class="hero contact-hero">
+      <div class="container">
+        <h1>Get in Touch</h1>
+        <p>Have questions about listing your business, need support, or just want to say hello? We'd love to hear from you!</p>
+      </div>
+    </section>
+
+    <!-- Contact Form + Info Section -->
+    <section class="contact-section container">
+      <div class="contact-grid">
+
+        <!-- Left: Contact Information -->
+        <div class="contact-info">
+          <h2>Reach Out</h2>
+          
+          <div class="info-item">
+            <span class="icon">📍</span>
+            <div>
+              <strong>Our Location</strong><br>
+              Thika Road, Nairobi County<br>
+              Kenya
+            </div>
+          </div>
+
+          <div class="info-item">
+            <span class="icon">✉️</span>
+            <div>
+              <strong>Email</strong><br>
+              <a href="mailto:support@localbiz.co.ke">support@localbiz.co.ke</a>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <span class="icon">📞</span>
+            <div>
+              <strong>Phone</strong><br>
+              +254 700 123 456
+            </div>
+          </div>
+
+          <div class="info-item">
+            <span class="icon">🕒</span>
+            <div>
+              <strong>Hours</strong><br>
+              Monday–Friday: 9am–5pm<br>
+              Saturday: 10am–2pm
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Form -->
+        <div class="contact-form">
+          <h2>Send us a Message</h2>
+          
+          <form action="#" method="POST">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required pattern="[A-Za-z]">
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Your Message</label>
+              <textarea id="message" name="message" rows="6" placeholder="How can we help you today?" required></textarea>
+            </div>
+
+            <button type="submit" class="btn primary">Send Message</button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Same footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-brand">LocalBiz</div>
+      <div class="footer-links">
+        <div>
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="#">Categories</a>
+          <a href="#">About Us</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div>
+          <h4>For Businesses</h4>
+          <a href="#">List Your Business</a>
+          <a href="#">Pricing</a>
+          <a href="#">Resources</a>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
